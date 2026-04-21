@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SQE LABS – Weekly Progress
 
 This repository contains weekly lab work and practice tasks for Software Quality Engineering (SQE).
@@ -38,3 +39,7 @@ The purpose of this repository is to:
 
 Nayab Munir  
 SQE Lab Work – Semester Project
+=======
+# sqe-labs-nayab
+Software Quality Lab
+>>>>>>> b3d1276239c9be0414ae4f61261222517d3df1b2
